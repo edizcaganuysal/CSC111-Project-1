@@ -1,0 +1,201 @@
+{
+  "locations": [
+    {
+      "id": 1,
+      "name": "Robarts Library",
+      "brief_description": "You stand at the entrance of Robarts Library, a towering concrete fortress of knowledge. \n A USB Drive rests on a nearby table, left behind by a student.",
+      "long_description": "Robarts Library looms above you, an architectural marvel. \n Rows of bookshelves stretch into the distance. \n The USB Drive sits on a desk, ready for you to take and upload at McLennan Physical Laboratories.",
+      "available_commands": { "go south": 6, "go east": 2, "take": 1, "enter code": 1 },
+      "code": 1491625,
+      "message": "You need to go to McLennan Physical Laboratories to enter the next code. \n The next code is 9 digits. \n It follows this pattern: 4,12,6,18..."
+    },
+    {
+      "id": 2,
+      "name": "Rotman School of Management",
+      "brief_description": "You enter the modern and sleek lobby of Rotman. \nBusiness students sit around in suits, discussing case studies and stock markets.",
+      "long_description": "The Rotman School of Management exudes an air of professionalism. \nGlass walls let sunlight pour in, casting reflections on the polished floors. \nA professor walks past, speaking animatedly into a Bluetooth headset. \nTo the south, there's a corridor leading further into the building, while to the east, a glass door leads outside.",
+      "available_commands": { "go south": 7, "go east": 3, "go west": 1 }
+    },
+    {
+      "id": 3,
+      "name": "Graham Library",
+      "brief_description": "You find yourself surrounded by towering bookshelves. \nThe smell of old parchment and ink fills the air, and the dim lighting creates a peaceful atmosphere.",
+      "long_description": "Graham Library is smaller but cozier than Robarts. \nAntique wooden tables sit in quiet study areas, illuminated by brass reading lamps. \nStudents scribble notes on ancient-looking texts, and a librarian meticulously reshelves books. \nThere’s a sign pointing toward a restricted archive section.",
+      "available_commands": { "go south": 8, "go east": 4, "go west": 2 }
+    },
+    {
+      "id": 4,
+      "name": "Trinity College",
+      "brief_description": "You step into the grand hall of Trinity College. \nStained glass windows cast colorful patterns on the polished wooden floors.",
+      "long_description": "The main hall of Trinity College carries an old-world charm. \nPortraits of past deans and scholars line the walls, their gazes following you as you move. \nThe large wooden doors lead outside, and a spiral staircase winds up to a mezzanine level. \nA student rushes past, muttering something about a debate tournament.",
+      "available_commands": { "go south": 9, "go east": 5, "go west": 3 }
+    },
+    {
+      "id": 5,
+      "name": "Victoria College",
+      "brief_description": "The open quad of Victoria College is a welcome sight. \n Your laptop charger sits on a bench nearby, waiting for you.",
+      "long_description": "Victoria College’s red-brick buildings surround the green quad. \n A statue stands in the middle, covered in graffiti. \n Your laptop charger rests on a bench, ready for you to take before heading to submit your project.",
+      "available_commands": { "go south": 10, "go west": 4, "take": 5, "drop": 5 }
+    },
+    {
+      "id": 6,
+      "name": "Ramsay Wright Laboratories",
+      "brief_description": "You enter the biological research hub, where students analyze slides and specimens.",
+      "long_description": "The hum of scientific equipment fills the air. \nA whiteboard covered in complex diagrams stands in the center. \nTo the east, a hallway leads to another lab.",
+      "available_commands": { "go north": 1, "go south": 11, "go east": 7, "drop": 6 }
+    },
+    {
+      "id": 7,
+      "name": "Sir Daniel Wilson Residence",
+      "brief_description": "This residence is a mix of old architecture and modern dorm life. \n A note on the cabinet reads: 'What is the sum of the first five prime numbers?",
+      "long_description": "Students rush past carrying laundry and snacks. \n The bulletin board in the hall is covered with posters. \nThere’s a locked cabinet with something inside. \nA note on the cabinet reads: 'What is the sum of the first five prime numbers?",
+      "available_commands": { "go north": 2, "go south": 12, "go east": 8, "go west": 6, "answer": 7, "take": 7 },
+      "target_answer": "28"
+    },
+    {
+      "id": 8,
+      "name": "University College",
+      "brief_description": "The historic halls of University College greet you with their stone arches and grandeur.",
+      "long_description": "A gothic atmosphere surrounds the halls. \nThe clock tower looms above, chiming softly. \nA set of stairs leads down to a quiet study lounge.",
+      "available_commands": { "go north": 3, "go south": 13, "go east": 9, "go west": 7 }
+    },
+    {
+      "id": 9,
+      "name": "Hart House",
+      "brief_description": "A cultural and recreational hub with a mix of athletic and artistic spaces.",
+      "long_description": "Music echoes from a nearby rehearsal room. \nThe scent of freshly brewed coffee drifts in from a student-run café. \nTo the west, a door leads back to University College.",
+      "available_commands": { "go north": 4, "go south": 14, "go east": 10, "go west": 8, "enter code": 9 },
+      "code": 13243546,
+      "message": "You need to go to the Robarts Library to enter the next code. \n The next code is 7 digit. It has follows this pattern: 1,4,9,16..."
+    },
+    {
+      "id": 10,
+      "name": "Saint Michael's College",
+      "brief_description": "A tranquil setting with ivy-covered walls and a peaceful courtyard.",
+      "long_description": "Students sit quietly in the courtyard, reading books or chatting. \nA chapel stands nearby, its doors open. \nThe path south leads further into campus.",
+      "available_commands": { "go north": 5, "go south": 15, "go west": 9 }
+    },
+
+    {
+      "id": 11,
+      "name": "Sidney Smith Hall",
+      "brief_description": "A bustling hub of student activity, filled with lecture halls and study spaces.",
+      "long_description": "The main lobby of Sidney Smith Hall is crowded with students rushing between classes. \nBulletin boards are covered with event flyers, and the sound of typing fills the air as people work on their assignments in study lounges.",
+      "available_commands": { "go north": 6, "go south": 16, "go east": 12 }
+    },
+    {
+      "id": 12,
+      "name": "Knox College",
+      "brief_description": "A historic and quiet building, home to theological studies and serene courtyards.",
+      "long_description": "Knox College's stone corridors exude an air of tranquility. \nThe scent of aged books lingers in the air as sunlight filters through stained glass windows.",
+      "available_commands": {  "go north": 7, "go south": 17, "go east": 13, "go west": 11 }
+    },
+    {
+      "id": 13,
+      "name": "Front Campus",
+      "brief_description": "A vast green space surrounded by historic buildings, often filled with students relaxing or studying. You find a piece of paper on the ground.",
+      "long_description": "Front Campus is a picturesque open area with a view of Convocation Hall. \nA few students are playing frisbee, while others sit on benches reading. \nThe lawn slopes gently toward the main road. You find a piece of paper on the ground.",
+      "available_commands": { "go north": 8, "go south": 18, "go east": 14, "go west": 12, "inspect note": 13, "enter code": 13 },
+      "code": 11235813,
+      "message": "You need to go to the Hart House to enter the next code. \n The next code is 8 digit again. It has follows this pattern: 1,3,2,4,3..."
+    },
+    {
+      "id": 14,
+      "name": "Sigmund Samuel Library",
+      "brief_description": "A quiet library housing collections in Canadian history and culture. \n The following is written on a piece of paper: 'I have keys but open no locks,I have space but no room,You can enter, but not go outside. What am I?",
+      "long_description": "The interior of the library is lined with wooden bookshelves filled with rare texts. \n A reading area near the windows offers a peaceful retreat from the busy campus outside. \n A staircase leads to a locked archive room. \n The following is written on a piece of paper: 'I have keys but open no locks,I have space but no room,You can enter, but not go outside. What am I?",
+      "available_commands": { "go north": 9, "go south": 19, "go east": 15, "go west": 13, "answer": 14, "take": 14 },
+      "target_answer": "Keyboard"
+    },
+    {
+      "id": 15,
+      "name": "Kelly Library",
+      "brief_description": "Rows of computers line one side, while private study rooms offer quiet spaces for research. \n You see your lecture notes in one of the study rooms",
+      "long_description": "Kelly Library combines modern and traditional study environments. \n Rows of computers line one side, while private study rooms offer quiet spaces for research. \n You see your lecture notes in one of the study rooms",
+      "available_commands": { "go north": 10, "go south": 20, "go west": 14, "take": 15, "drop": 15 }
+    },
+    {
+      "id": 16,
+      "name": "McLennan Physical Laboratories",
+      "brief_description": "A hub for physics and material science research, buzzing with activity.",
+      "long_description": "The air is thick with the scent of experiments in progress. \nOscilloscopes and beakers cover the desks. \nA bulletin board lists upcoming physics talks. \nThe corridor extends to more labs.",
+      "available_commands": { "go north": 11, "go south": 21, "go east": 17, "drop": 16, "enter code": 16 },
+      "code": 412618927
+    },
+    {
+      "id": 17,
+      "name": "Myhal Centre for Engineering Innovation",
+      "brief_description": "A modern engineering facility filled with cutting-edge technology.",
+      "long_description": "Bright LED screens display real-time project updates. \nStudents discuss robotics near the workshop area. \nA stairwell leads to the upper level where drones are being tested.",
+      "available_commands": { "go north": 12, "go south": 22, "go east": 18, "go west": 16, "drop": 17 }
+    },
+    {
+      "id": 18,
+      "name": "Convocation Hall",
+      "brief_description": "A grand circular auditorium where countless students have graduated.",
+      "long_description": "The domed ceiling echoes every footstep. \nA podium stands at the front. \nThere is a locked door labeled 'Backstage'.",
+      "available_commands": { "go north": 13, "go south": 23, "go east": 19, "go west": 17, "drop": 18 }
+    },
+    {
+      "id": 19,
+      "name": "Medical Sciences Building West",
+      "brief_description": "A research facility bustling with medical students and faculty.",
+      "long_description": "Microscopes line the workbenches as students analyze tissue samples. \nPosters about medical breakthroughs adorn the walls. \nThe scent of antiseptic is strong in the air.",
+      "available_commands": { "go north": 14, "go south": 24, "go east": 20, "go west": 18 }
+    },
+    {
+      "id": 20,
+      "name": "Medical Sciences Building East",
+      "brief_description": "The eastern wing of the Medical Sciences complex, focused on research and lectures.",
+      "long_description": "A lecture hall echoes with the voice of a professor explaining neuroanatomy. \nGlass-walled labs reveal students engaged in experiments. \nA corridor leads to an anatomy museum.",
+      "available_commands": { "go north": 15, "go south": 25, "go west": 19 }
+    },
+    {
+      "id": 21,
+      "name": "Bahen Centre",
+      "brief_description": "A modern hub for computer science and engineering students, filled with study spaces and labs.",
+      "long_description": "The Bahen Centre is a sleek, high-tech building with multiple floors dedicated to engineering and computer science. \nStudents type away on their laptops in collaborative workspaces, while others rush to their next lecture. \nThe hallways are lined with posters of upcoming hackathons and research breakthroughs.",
+      "available_commands": { "go north": 16, "go east": 22, "drop": 21 }
+    },
+    {
+      "id": 22,
+      "name": "Wallberg Memorial Building",
+      "brief_description": "A historic chemistry building with intricate architecture and a strong academic presence.",
+      "long_description": "The Wallberg Memorial Building stands tall, showcasing its historical significance. \nThe doors are locked, but you can see through the windows into dimly lit chemistry labs filled with glass beakers and experiment stations. \nA sign on the door reads: 'Restricted Access – Authorized Personnel Only.'",
+      "available_commands": { "go north": 17, "go east": 23, "go west": 21 }
+    },
+    {
+      "id": 23,
+      "name": "Mechanical Engineering Building",
+      "brief_description": "A hub of innovation where gears and circuits come to life. \n The note on the keypad says: I have cities but no houses, I have mountains but no trees, I have water but no fish. What am I?",
+      "long_description": "You step into the Mechanical Engineering Building, where the hum of machines fills the air. \n Diagrams of complex mechanisms cover the whiteboards, and a half-assembled robotic arm sits on a table. \n However, a heavy metal door blocks further access, and a keypad awaits an answer. \n The note on the keypad says: I have cities but no houses, I have mountains but no trees, I have water but no fish. What am I?",
+      "available_commands": { "go north": 18, "go east": 24, "go west": 22, "answer": 23, "take": 23 },
+      "target_answer": "Map"
+    },
+    {
+      "id": 24,
+      "name": "Health Sciences Building",
+      "brief_description": "A center for medical and health sciences research, buzzing with students in lab coats.",
+      "long_description": "The Health Sciences Building is filled with classrooms and research labs dedicated to medicine and human biology. \nA skeleton model stands near the entrance, and a group of students huddle around a cadaver for a lesson. \nThe smell of antiseptic fills the air.",
+      "available_commands": { "go north": 19, "go east": 25, "go west": 23 }
+    },
+    {
+      "id": 25,
+      "name": "Pharmacy Building",
+      "brief_description": "A place of pharmaceutical studies with research labs dedicated to developing medicine.",
+      "long_description": "The Pharmacy Building has a sleek modern design, with glass panels allowing sunlight to pour into its open spaces. \nStudents in white coats discuss formulas and compounds as they walk past rows of chemical storage. \nThere is a strict 'No Unauthorized Access' sign on one of the lab doors.",
+      "available_commands": { "go north": 20, "go west": 24 }
+    }
+],
+
+
+  "items": [
+    {"name": "USB Drive", "description": "A small USB drive containing the only copy of your project game. \n You need to upload it to McLennan Physical Laboratories for final submission.", "start_position": 1, "current_position": 1, "target_position": 16, "target_points": 20, "hidden": false},
+    {"name": "Laptop Charger", "description": "Your charger, essential to power your laptop for fixing final PythonTA errors. \n You need to bring it to Ramsay Wright Laboratories to power up your laptop.", "start_position": 5, "current_position": 5, "target_position": 6, "target_points": 10, "hidden": false},
+    {"name": "Lucky Mug", "description": "Your UofT mug that symbolizes all-nighters and victories. \n You need to take it to Victoria College before submitting your project.", "start_position": 7, "current_position": 7, "target_position": 5, "target_points": 5, "hidden": true},
+    {"name": "Project Notes", "description": "Crumpled notes from lectures, holding insights crucial to solve your final code issues. \n You can't focus in Sigmund Samuel, you need to take the notes to Kelly Library for review in a quiet environment.", "start_position": 14, "current_position": 14, "target_position": 15, "target_points": 10, "hidden": true},
+    {"name": "Lecture Notes", "description": "Your course journal with syntax for tricky functions. \n You need to hand it to a classmate at Myhal for debugging advice.", "start_position": 15, "current_position": 15, "target_position": 17, "target_points": 5, "hidden": false},
+    {"name": "Simulation Code", "description": "Your simulation code. It’s crucial for project submission. \n You need to take it to Bahen center to review it for the last time with a TA.", "start_position": 23, "current_position": 23, "target_position": 21, "target_points": 10, "hidden": true},
+    {"name": "Project Report", "description": "Your final written report. It’s crucial for project submission. \n You need to take it to Convocation Hall to get last feedback from Prof. Sadia.", "start_position": 16, "current_position": 16, "target_position": 18, "target_points": 40, "hidden": true}
+  ]
+}

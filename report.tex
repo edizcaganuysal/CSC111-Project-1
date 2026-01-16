@@ -1,0 +1,182 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath}
+\usepackage{amsfonts}
+\usepackage{amsthm}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=0.75in]{geometry}
+
+\title{CSC111 Winter 2025 Project 1}
+\author{Ediz Cagan Uysal}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\section*{Running the game}
+We can run the game by simply running \texttt{adventure.py}.
+
+\section*{Game Map}
+
+\begin{verbatim}
+  1   2   3   4   5
+  6   7   8   9   10
+  11  12  13  14  15
+  16  17  18  19  20
+  21  22  23  24  25
+\end{verbatim}
+
+Starting location is: 1
+
+\section*{Game solution}
+
+\textbf{List of commands:}
+\\
+"take", "usb drive", "go east", "go east", "go east", "go east", "take", "laptop charger", "go south", "go west", "go west", "go west", "answer", 28,
+                       "take", "lucky mug", "go west", "drop", "laptop charger", "go south", "go west", "go east", "go east", "inspect note", "enter code", 11235813, "go east",
+                       "answer", "keyboard", "take", "project notes", "go east", "take", "lecture notes", "drop", "project notes", "go north", "go west", "open notebook", "enter code",
+                       "13243546", "open map", "go north", "go east", "inventory", "drop", "lucky mug", "go west", "go west", "go west", "go west", "open notebook", "enter code", "1491625",
+                       "go south", "go south", "go south", "inventory", "drop", "usb drive", "open notebook", "enter code", 412618927, "go east", "inventory", "drop", "lecture notes", "go east",
+                       "drop", "project report", "go east", "go east", "go south", "go west", "go west", "answer", "map", "take", "simulation code", "go west", "go west", "drop", "simulation code"
+
+\section*{Lose condition(s)}
+
+\textbf{Description of how to lose the game: }
+\\
+Losing the game depends on the variables score and turns. Both of these variables are initialized as 0. Each turn is considered as 5 minutes in-game time. The game starts at 9:00. The game ends when the in-game time is 16:00 (player takes 84 turns) or if the score is equal to 100. Player loses if score is less than 50 when the time is 16:00. Only actions that take time (non-menu actions) count towards turns. These actions are "take", "drop", "go south", "go north", "go east", "go west", "answer", "inspect note", and "enter code". Players can only gain points for the variable score by dropping items to target locations.
+
+\textbf{List of commands: }
+\\
+"go east", "go west", "go east", "go west", "go east", "go west", "go east", "go west", "go east", "go west", "go east", "go west", "go east", "go west", "go east", "go west", "go east", "go west", "go east", "go west", "go east", "go west", "go east", "go west", "go east", "go west", "go east", "go west", "go east", "go west", "go east", "go west", "go east", "go west", "go east", "go west", "go east", "go west", "go east", "go west", "go east", "go west", "go east", "go west", "go east", "go west", "go east", "go west", "go east", "go west", "go east", "go west", "go east", "go west", "go east", "go west", "go east", "go west", "go east", "go west", "go east", "go west", "go east", "go west", "go east", "go west", "go east", "go west", "go east", "go west", "go east", "go west", "go east", "go west", "go east", "go west", "go east", "go west", "go east", "go west", "go east", "go west", "go east", "go west"
+\\
+
+\textbf{Which parts of your code are involved in this functionality: }
+\\
+Both score and turns are instance variables of the class \texttt{AdventureGame}. These variables are only modified in the file \texttt{adventure.py}. The method \texttt{get\_score} calculates the score by summing up the target points of items that are placed at target locations. The methods \texttt{take} and \texttt{drop} increase turns by 1 if the player successfully completes the action. All the other actions are checked by the nested if statement inside the main while loop of \texttt{\_\_main\_\_}. The commands "go south", "go north", "go east", and "go west" increase turns by 2, while the commands "answer", "inspect note", and "enter code"
+increase turns by 1 each time they are executed.
+
+
+Lose condition (\( \text{turns} = 84 \text{ and score} < 50 \) is continuously checked by an if statement that is inside the while loop of the game.
+
+% Copy-paste the above if you have multiple lose conditions and describe each possible way to lose the game
+
+\section*{Inventory}
+
+
+
+\begin{enumerate}
+\item All location IDs that involve items in the game:
+\\
+1, 5, 6, 7, 14, 15, 16, 17, 18, 21, 23
+\item Item data:
+\begin{enumerate}
+        \item For Item 1:
+    \begin{itemize}
+    \item Item name: USB Drive
+    \item Item start location ID: 1
+    \item Item target location ID: 16
+    \end{itemize}
+        \item For Item 2:
+    \begin{itemize}
+    \item Item name: Laptop Charger
+    \item Item start location ID: 5
+    \item Item target location ID: 6
+    \end{itemize}
+        \item For Item 3:
+    \begin{itemize}
+    \item Item name: Lucky Mug
+    \item Item start location ID: 7
+    \item Item target location ID: 5
+    \end{itemize}
+        \item For Item 4:
+    \begin{itemize}
+    \item Item name: Project Notes
+    \item Item start location ID: 14
+    \item Item target location ID: 15
+    \end{itemize}
+        \item For Item 5:
+    \begin{itemize}
+    \item Item name: Lecture Notes
+    \item Item start location ID: 15
+    \item Item target location ID: 17
+    \end{itemize}
+        \item For Item 6:
+    \begin{itemize}
+    \item Item name: Simulation Code
+    \item Item start location ID: 23
+    \item Item target location ID: 21
+    \end{itemize}
+        \item For Item 7:
+    \begin{itemize}
+    \item Item name: Project Report
+    \item Item start location ID: 16
+    \item Item target location ID: 18
+    \end{itemize}
+    % Copy-paste the above if you have more items, to list ALL items
+
+\end{enumerate}
+
+    \item Exact command(s) that should be used to pick up an item (choose any one item for this example), and the command(s) used to use/drop the item (can copy the list you assigned to \texttt{inventory\_demo} in the \texttt{project1\_simulation.py} file)
+    \\
+        "inventory", "take", "usb drive", "inventory", "go south", "go south", "go south", "drop", "usb drive", "inventory"
+
+    \item Which parts of your code (file, class, function/method) are involved in handling the \texttt{inventory} command:
+    \\
+
+    The methods \texttt{take} and \texttt{drop} are used to modify the inventory. The command "undo" can also modify the inventory if it is used for the commands "take" or "drop". The command "inventory" is checked by an if statement, which prints the item name as well as the target location for each item that is in inventory. If there are no items, the message "inventory is empty" is printed.
+
+\end{enumerate}
+
+\section*{Score}
+\begin{enumerate}
+
+    \item
+    Briefly describe the way players can earn scores in your game. Include the first location in which they can increase their score, and the exact list of command(s) leading up to the score increase:
+    \\
+    The only way players can earn score is to take items and drop them to target locations. The first location players
+    can increase score is McLennan Labs (id: 16). The exact commands to increase score at this location is:
+    "take", "usb drive", "score", "go south", "go south", "go south", "drop", "usb drive", "score"
+
+    \item Copy the list you assigned to \texttt{scores\_demo} in the \texttt{project1\_simulation.py} file into this section of the report:
+
+    "score", "take", "usb drive", "score", "go south", "go south", "go south", "drop", "usb drive", "score"
+
+    \item Which parts of your code (file, class, function/method) are involved in handling the \texttt{score} functionality:
+    \\
+    Score depends on the "current\_position" and "target\_position" attributes of the class \texttt{Item}. "current\_position" is only modified in the method \texttt{drop} in class \texttt{Adventure Game} if the player successfully drops the correct item to the correct location. The method \texttt{get\_score} in class \texttt{Adventure Game} is used to calculate score, which is called at the end of each turn to check whether the player won the game or not. This method is also used when player uses the command "score" to reveal the score.
+
+\end{enumerate}
+
+\section*{Enhancements}
+\begin{enumerate}
+    \item Describe your enhancement \#1 here
+    \begin{itemize}
+        \item One answer puzzles. In some of the locations player needs to answer a question to reveal the item name. The item is hidden until the question is answered correctly, so the player can't take the item even if they correctly guess the item name.
+        \item medium
+        \item I needed to add the attribute "target\_answer" and the method "check\_answer" to the class \texttt{Location}, and the attribute "hidden" to the class \texttt{Item}. In \texttt{adventure.py}, I modified the method \texttt{take} to prevent users from taking hidden items, and added the command "answer". Then I added one math question and two riddles to the json file for locations 7, 14, and 23 respectively.
+        \item "go south", "go east", "take", "lucky mug", "answer", 28, "take", "lucky mug"
+    \end{itemize}
+    \item Describe your enhancement \#2 here
+    \begin{itemize}
+        \item Complex code puzzle. The player needs to unlock a series of hidden vaults by entering codes in the correct order. A note found at Front Campus reveals the first hint. After entering the correct code there, the next hint directs the player to Hart House. Each time a code is entered, the player records the revealed message in their notebook, which can be viewed with the "open notebook" command. After Hart House, the player proceeds to Robarts, then to McLennan Physical Laboratories for the final code. Upon entering the last correct code, the Project Report is added to the inventory.
+        \item High
+        \item I made various changes to multiple parts of the code and multiple files. I added the choices "inspect note", "enter code", and "open notebook" for this puzzle. I added the attribute "note" to class \texttt{AdventureGame}, and the attributes "code" and "message" to class \texttt{Location}. Then modified the json file to add codes and messages to certain locations.
+        \item "go south", "go south", "go east", "go east", "inspect note", "open notebook", "enter code", 11235813, "open notebook", "go north", "go east", "enter code", 13243546, "open notebook", "go north", "go west", "go west", "go west", "enter code", 1491625, "go south", "go south", "go south", "inventory", "enter code", 412618927, "inventory"
+    \end{itemize}
+    \item Describe your enhancement \#3 here
+    \begin{itemize}
+        \item Check time
+        \item low
+        \item I only added the command "check time" for this enhancement, which converts every turn to 5 minutes of in-game time and prints the time.
+        \item "check time", "take", "usb drive", "check time", "go south", "check time"
+    \end{itemize}
+    \item Describe your enhancement \#4 here
+    \begin{itemize}
+        \item Open map
+        \item medium
+        \item I added the attribute "map" to the class \texttt{AdventureGame}, and the command "open map". The command "open map" iterates the locations and adds "(visited)" next to location name for the locations that are visited. I faced the problem of visited being added multiple times, which I resolved by checking if visited was already added before adding it.
+        \item "open map", "go south", "open map", "go east", "open map"
+    \end{itemize}
+
+\end{enumerate}
+
+\end{document}
